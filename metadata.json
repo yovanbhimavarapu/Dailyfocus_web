@@ -1,0 +1,5 @@
+{
+  "name": "DailyFocus",
+  "description": "A modern, minimalist daily task tracker with calendar navigation, progress analytics, and local persistence.",
+  "requestFramePermissions": []
+}
