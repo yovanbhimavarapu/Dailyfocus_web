@@ -11,7 +11,6 @@ import {
   Undo,
   Check
 } from 'lucide-react';
-import { v4 as uuidv4 } from 'uuid'; // Actually we need a simple ID generator if we can't use libraries, but I'll make a helper.
 
 import { Calendar } from './components/Calendar';
 import { WeeklyChart } from './components/Charts';
@@ -39,7 +38,7 @@ import {
   searchTasks 
 } from './services/storage';
 
-// Simple UUID generator since we can't easily import 'uuid' without a package.json in this specific format
+// Simple UUID generator
 const generateId = () => Math.random().toString(36).substring(2, 15) + Math.random().toString(36).substring(2, 15);
 
 function App() {
@@ -343,7 +342,7 @@ function App() {
             {/* Task Input */}
             <form onSubmit={handleAddTask} className="group">
               <div className="relative">
-                <div className="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+                <div className="absolute top-1/2 -translate-y-1/2 left-4 flex items-center pointer-events-none">
                   <Plus className="w-5 h-5 text-slate-400" />
                 </div>
                 <input
